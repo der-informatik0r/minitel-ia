@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3615: AI chat on a Minitel</title>
+<meta name="description" content="Install the 3615 firmware on an ESP32 from your browser.">
+<script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#ddd;font:17px/1.5 ui-monospace,Menlo,Consolas,monospace}
+main{max-width:50rem;margin:auto;padding:1rem}
+img{display:block;width:100%;height:auto;image-rendering:pixelated}
+h1{background:#eee;color:#111;font-size:1.1rem;padding:.4rem .7rem;margin:0 0 1.5rem}
+h2{font-size:1rem;color:#fff;margin:2rem 0 .3rem}
+a{color:#fff}
+li{margin:.4rem 0}
+button{font:inherit;font-weight:bold;background:#eee;color:#111;border:0;padding:.8rem 1.4rem;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.box{border:1px solid #777;padding:1rem;margin:1rem 0}
+</style></head><body><main>
+<img src="themes.png" alt="Block graphics of the themes MISTRAL, ORACLE and ESPACE" width="800" height="624">
+<h1>3615: AI CHAT ON A MINITEL</h1>
+<p>This page installs the firmware on an ESP32 that is wired to a Minitel 1B.
+You need a computer with Chrome or Edge.</p>
+<ol>
+<li>Wire the ESP32 as shown in the <a href="https://github.com/der-informatik0r/minitel_3615#wiring">wiring table</a>.</li>
+<li>If the ESP32 gets power from the Minitel through a voltage converter, disconnect that first.
+Never use it together with USB.</li>
+<li>Connect the ESP32 by USB, press Install and choose the serial port.</li>
+<li>Switch on the Minitel and follow the instructions on its screen.</li>
+</ol>
+<esp-web-install-button manifest="manifest.json">
+<button slot="activate">Install</button>
+<div class="box" slot="unsupported">This browser can't reach USB devices. Please use Chrome or Edge on a computer.</div>
+<div class="box" slot="not-allowed">The browser only allows this on a secure (https) page.</div>
+</esp-web-install-button>
+<h2>Updating</h2>
+<p>When asked, leave "Erase device" unticked to keep your WiFi and API key.</p>
+<h2>No serial port?</h2>
+<p>Try another USB cable, as some only carry power. Older Windows and macOS versions need a driver for the
+CH340 or CP2102 chip on the board.</p>
+<h2>About</h2>
+<p>Free software (GPL 3) by der-informatik0r. <a href="https://github.com/der-informatik0r/minitel_3615">Source code and manual</a>.
+Unofficial, no connection with Mistral AI, Orange or France Télécom.</p>
+<p>Thanks to Eric Sérandour, whose library <a href="https://github.com/eserandour/Minitel1B_Hard">Minitel1B_Hard</a> this is built on.</p>
+</main></body></html>
