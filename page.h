@@ -59,7 +59,7 @@ small{color:#aaa;display:block;margin-top:.2rem}
 <button id="save">Test and save</button>
 </form>
 <div id="message" role="status" aria-live="polite"></div>
-<small>Unofficial open-source project, no connection with Mistral AI or Orange.<br>github.com/der-informatik0r/minitel_3615</small>
+<small>Unofficial open-source project, no connection with Mistral AI or Orange.<br>github.com/der-informatik0r/minitel-ia</small>
 </main><script>
 const $ = id => document.getElementById(id);
 let saved = {}, busy = false;

@@ -1,5 +1,5 @@
 {
-  "name": "3615 Minitel",
+  "name": "minitel-ia",
   "version": "dev",
   "new_install_prompt_erase": true,
   "builds": [

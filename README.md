@@ -1,4 +1,4 @@
-# 3615: AI chat on a Minitel
+# minitel-ia: AI chat on a Minitel
 
 *What if AI chat had existed at the same time as the Minitel?*
 
@@ -96,7 +96,7 @@ leg to GND. Leave the converter's EN pin unconnected.
 
 ### From the browser
 
-Open **https://der-informatik0r.github.io/minitel_3615/** with Chrome or Edge on a computer,
+Open **https://der-informatik0r.github.io/minitel-ia/** with Chrome or Edge on a computer,
 connect the ESP32 by USB and press Install.
 
 ### From source
@@ -104,7 +104,7 @@ connect the ESP32 by USB and press Install.
 1. Install the ESP32 boards (tested with 4.0.0) in the Arduino IDE or `arduino-cli`.
 2. Install the libraries [ArduinoJson](https://arduinojson.org) (tested with 7.4.3) and
    [Minitel1B_Hard](https://github.com/eserandour/Minitel1B_Hard) (as a ZIP file).
-3. The folder must be called `minitel_3615`. GitHub's ZIP file adds `-main`, so rename it.
+3. The folder must be called `minitel-ia`. GitHub's ZIP file adds `-main`, so rename it.
 4. Choose the board "ESP32 Dev Module" and the partition scheme "Huge APP", then upload. With
    `arduino-cli`, `sketch.yaml` takes care of both:
 

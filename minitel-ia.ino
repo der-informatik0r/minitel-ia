@@ -1,7 +1,7 @@
 /*
-  3615: an AI chat terminal on a Minitel 1B.
+  minitel-ia: an AI chat terminal on a Minitel 1B.
   Copyright (C) 2026 der-informatik0r. License: GPL-3.0, see LICENSE.
-  https://github.com/der-informatik0r/minitel_3615
+  https://github.com/der-informatik0r/minitel-ia
 
   WiFi, AI service and key are entered on a setup page, see portal.
 
