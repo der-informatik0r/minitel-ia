@@ -27,8 +27,9 @@ keyboard, and answers appear at 4800 baud.
 - An ESP32 board, "ESP32-WROOM-32 DevKit" type with 4 MB flash
 - One 2N2222 transistor, two 10 kΩ resistors and one 20 kΩ resistor (or two more 10 kΩ in series)
 - A 5-pin DIN plug (180°)
-- Only for power from the Minitel: a Mini 560 converter, **3.3 V version**, a switch and a
-  470 µF capacitor
+- Only for power from the Minitel: a Mini 560 converter, **3.3 V version**, and a 470 µF capacitor
+- Optional, to make it permanent: a perfboard, sockets and a printed case, see
+  [Building it](#building-it)
 - An API key for Mistral, or for another service with an OpenAI-style `/v1` interface
 
 ## Wiring
@@ -69,15 +70,15 @@ The pin order of the 2N2222 differs between manufacturers, so check the datashee
 USB is the simplest. The Minitel can also power the ESP32:
 
 ```text
-DIN 5 --[500 mA fuse, optional]-- IN+  Mini 560  OUT+ --[switch]-- 3V3
-DIN 2 --------------------------- IN-  (3.3 V)   OUT- ------------ GND
+DIN 5 --[500 mA fuse, optional]-- IN+  Mini 560  OUT+ ---- 3V3
+DIN 2 --------------------------- IN-  (3.3 V)   OUT- ---- GND
 ```
 
-Put the 470 µF capacitor between 3V3 and GND on the ESP32's side of the switch, with the striped
-leg to GND. Leave the converter's EN pin unconnected.
+Put the 470 µF capacitor between 3V3 and GND, with the striped leg to GND. Leave the converter's
+EN pin unconnected.
 
-- **Never use USB and power from the Minitel together.** Switch off the converter before
-  plugging in USB.
+- **Never use USB and power from the Minitel together. Unplug the DIN plug from the Minitel
+  before plugging in USB.**
 - Never connect DIN 5 directly to the ESP32.
 - Measure the converter's output before connecting the ESP32: it must be about 3.3 V, because the
   3V3 pin has no protection.
@@ -92,12 +93,18 @@ leg to GND. Leave the converter's EN pin unconnected.
 | Converter OUT+ to OUT- | about 3.3 V |
 | 3V3 to GND and DIN 5 to DIN 2, everything unplugged | no short |
 
+### Building it
+
+- **[Perfboard layout](docs/perfboard.md)** with the parts list, every hole, and the checks to do
+  before the ESP32 goes in
+- **[Case](case)** to print, in two parts
+
 ## Installing
 
 ### From the browser
 
 Open **https://der-informatik0r.github.io/minitel-ia/** with Chrome or Edge on a computer,
-connect the ESP32 by USB and press Install.
+connect the ESP32 by USB and press Install. If it is powered by the Minitel, unplug it there first.
 
 ### From source
 
@@ -139,11 +146,12 @@ You pay for the AI service yourself. Set a spending limit there if you can.
 | CORRECTION / ANNULATION | delete a character / everything |
 | RETOUR / SUITE | page up / down |
 | SOMMAIRE | new chat |
-| GUIDE | help |
+| GUIDE | help, same as `*help` |
 | CONNEXION/FIN | hang up, dial again |
 
 | Command | |
 |---|---|
+| `*help` | show the keys and commands |
 | `*theme`, `*theme oracle` | list themes, change the theme |
 | `*show` | show the last drawing again |
 | `*beep` | sound on or off. The Minitel's beep is loud, so it starts switched off |

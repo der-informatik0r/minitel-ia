@@ -146,7 +146,10 @@ static void startCall() {
 static void command(const String &text) {
   screen::endInput();
   typed.clear();
-  if (text == "*setup") {
+  if (text == "*help") {
+    help();
+    return;
+  } else if (text == "*setup") {
     say(screen::DIM, "One moment...");
     net::openSetup();
   } else if (text == "*theme") {
@@ -182,7 +185,7 @@ static void command(const String &text) {
   } else if (text == "*erase") {
     say(screen::DIM, "This deletes the WiFi password and the API key. To confirm: *erase yes");
   } else {
-    say(screen::DIM, "*theme *show *beep *setup *erase");
+    say(screen::DIM, "Unknown command. *help shows all.");
   }
   prompt();
 }

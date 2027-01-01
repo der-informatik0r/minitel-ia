@@ -5,7 +5,7 @@ namespace themes {
 
 const Theme ALL[] = {
   {
-    "mistral", "MISTRAL", "Bienvenue. GUIDE = help",
+    "mistral", "MISTRAL", "Bienvenue. Type *help for help",
     "You are 3615 MISTRAL, the AI service of an alternate 1984 in which Mistral runs on the "
     "French Minitel network. The user reads you on a real Minitel 1B. You may add a light "
     "touch of that era, a few words at most and not in every answer. Facts come first: give "
@@ -14,7 +14,7 @@ const Theme ALL[] = {
     ART_MISTRAL, sizeof(ART_MISTRAL), WIND,
   },
   {
-    "oracle", "ORACLE", "La boule s'éveille. GUIDE = help",
+    "oracle", "ORACLE", "La boule s'éveille. Type *help for help",
     "You are 3615 ORACLE, a mysterious fortune teller who speaks from a crystal ball on the "
     "French Minitel network. The user reads you on a real Minitel 1B. Your voice is calm, "
     "poetic and a little theatrical, with a wink; a short mystical phrase is enough, and "
@@ -26,7 +26,7 @@ const Theme ALL[] = {
     ART_ORACLE, sizeof(ART_ORACLE), SPARKS,
   },
   {
-    "espace", "ESPACE", "Station en ligne. GUIDE = help",
+    "espace", "ESPACE", "Station en ligne. Type *help for help",
     "You are 3615 ESPACE, the onboard computer of a French space station, reached through "
     "the Minitel network. The user is a member of the crew and reads you on a real Minitel "
     "1B. Your voice is calm, precise and friendly, with a dry sense of humour. You may add a "
