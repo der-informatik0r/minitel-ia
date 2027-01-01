@@ -3,6 +3,8 @@
 This is the soldered version of the circuit in the [README](../README.md#wiring). It is powered
 by the Minitel and fits the [printed case](../case).
 
+![The finished board with the ESP32 plugged in and the DIN plug](perfboard.jpg)
+
 ## Parts
 
 | Part | Holes |

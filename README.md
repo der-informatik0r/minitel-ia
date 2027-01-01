@@ -6,7 +6,7 @@ This turns a French Minitel 1B from the 1980s into an AI terminal. An ESP32 boar
 the Minitel to your WiFi and to an AI service of your choice. You type on the original
 keyboard, and answers appear at 4800 baud.
 
-![The three themes](docs/themes.png)
+![3615 MISTRAL running on a Minitel 1B](docs/minitel.jpg)
 
 - **Three themes** with their own art, animations and AI personality: MISTRAL, ORACLE (a
   fortune teller) and ESPACE (the computer of a space station)
@@ -14,9 +14,14 @@ keyboard, and answers appear at 4800 baud.
 - **Setup by phone:** WiFi and API key are entered on a web page, nothing is in the code
 - **Connexion/Fin** hangs up and dials 3615 again, with an imaginary bill in francs
 
-![Pictures drawn by the AI](docs/drawings.png)
+![The three themes](docs/themes.png)
 
-*Real answers from the AI, shown with a preview of the ESP32's drawing code.*
+![A cat drawn by the AI, on the Minitel's screen](docs/cat.jpg)
+
+![More pictures drawn by the AI](docs/drawings.png)
+
+*The cat is a photo of the real screen. The pictures below it are real answers from the AI, shown
+with a preview of the ESP32's drawing code.*
 
 > This is an unofficial hobby project. It has no connection with Mistral AI, Orange or
 > France Télécom.
@@ -126,6 +131,8 @@ arduino-cli upload -p /dev/ttyUSB0 .
 2. Join that WiFi with your phone. If no page opens, go to `http://192.168.4.1`.
 3. Choose your WiFi (2.4 GHz only), your AI service and a theme, and enter the API key.
 4. Press "Test and save". The Minitel starts when everything works.
+
+![The setup screen with WiFi name, password and QR code](docs/setup.jpg)
 
 ### AI services
 
