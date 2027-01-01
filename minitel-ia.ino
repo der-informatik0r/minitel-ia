@@ -24,12 +24,12 @@
 
 #include <Minitel1B_Hard.h>   // key names
 #include <vector>
-#include "drawing.h"
-#include "net.h"
-#include "screen.h"
-#include "settings.h"
-#include "textclean.h"
-#include "themes.h"
+#include "src/drawing.h"
+#include "src/net.h"
+#include "src/screen.h"
+#include "src/settings.h"
+#include "src/textclean.h"
+#include "src/themes.h"
 
 static enum {
   IDLE, WAITING, ANSWERING, SETUP,
